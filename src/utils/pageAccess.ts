@@ -22,7 +22,7 @@ function signingKey(): Buffer | null {
   if (secret) return createHash("sha256").update(secret).digest();
   const password = process.env.PAGE_ACCESS_PASSWORD;
   if (password) {
-    return createHash("sha256").update(`magic-portfolio:page-access:${password}`).digest();
+    return createHash("sha256").update(`harjotmakkar-portfolio:page-access:${password}`).digest();
   }
   return null;
 }
